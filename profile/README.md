@@ -1,3 +1,5 @@
+<img src="../assets/localdevkit-mark.svg" alt="Local Dev Kit logo" width="88" height="88">
+
 # Local Dev Kit
 
 Focused developer utilities that solve awkward format and configuration tasks directly in the browser.
