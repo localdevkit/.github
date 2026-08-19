@@ -7,4 +7,3 @@ It does not contain the Local Dev Kit application source, user configuration, ke
 - Product suggestions: [ideas@localdevkit.com](mailto:ideas@localdevkit.com)
 - Security reports: [security@localdevkit.com](mailto:security@localdevkit.com)
 - Legal and privacy questions: [legal@localdevkit.com](mailto:legal@localdevkit.com)
-

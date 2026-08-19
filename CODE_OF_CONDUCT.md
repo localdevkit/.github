@@ -12,4 +12,3 @@ When interacting with maintainers or other community members:
 - do not use Local Dev Kit spaces for spam, unrelated promotion, or deceptive security claims.
 
 Maintainers may edit or remove content and restrict participation when needed to protect people, the project, or its security boundaries. Report serious conduct or privacy concerns privately to [legal@localdevkit.com](mailto:legal@localdevkit.com). Do not include unnecessary personal or sensitive information.
-

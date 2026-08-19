@@ -22,4 +22,3 @@ Local Dev Kit is being prepared as a free, privacy-first service at [localdevkit
 Local Dev Kit is in private acceptance testing ahead of its planned September 2026 launch. The application source remains private while licensing, security, and public-release checks are completed.
 
 Have a small developer problem worth solving? Email [ideas@localdevkit.com](mailto:ideas@localdevkit.com). Do not send production configuration, private keys, access tokens, customer data, or other secrets.
-

@@ -16,4 +16,3 @@ Maintainers will acknowledge and assess reports as availability permits, prepare
 - Do not attempt denial of service or access another person's data.
 - Stop testing if unexpected sensitive data becomes visible.
 - Give maintainers reasonable time to investigate and deploy a fix before disclosure.
-

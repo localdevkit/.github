@@ -15,4 +15,3 @@ You can still help by emailing [ideas@localdevkit.com](mailto:ideas@localdevkit.
 Security issues must be reported privately through [security@localdevkit.com](mailto:security@localdevkit.com), not through a public issue or product-suggestion email.
 
 If external contributions are opened later, this document will be updated with the license, development setup, verification gates, and contribution workflow before submissions are accepted.
-
